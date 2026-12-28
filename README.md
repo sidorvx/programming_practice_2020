@@ -1,3 +1,25 @@
+# Python Programming Practice · 2020
+
+**Selected undergraduate coursework** · Python fundamentals · MIPT
+
+This educational fork records my early programming practice, from basic exercises to small implementations. The original course materials are preserved below with attribution to the [upstream repository](https://github.com/Vivleann/programming_practice_2020).
+
+## Selected coursework
+
+| Work | What it demonstrates |
+| --- | --- |
+| [Week 03](week03/) | Writing small Python programs and solving introductory exercises |
+| [Week 06](week06/) | Structured programming and problem-solving |
+| [Week 08](week08/) | A collection of further Python exercises |
+| [Vector exercise](Vector/Main.py) | A small vector-algebra implementation |
+
+These are historical learning exercises, not maintained production packages. See the [commit history](https://github.com/sidorvx/programming_practice_2020/commits/master/) for my submissions.
+
+---
+
+<details>
+<summary>Original course README (Russian)</summary>
+
 # Практика программирования на Python 2020
 
 ------------------
@@ -34,3 +56,5 @@
   * Запушить всю эту историю
   * Создать пул реквест, чтобы мы смогли посмотреть на ваши деяния
   * Если есть какие-либо затруднения или вопросы, и за 15 минут гугл не дал ответа, обязательно нужно спросить в чате, затруднения не только у вас, инструкция намеренно не слишком подробная.
+
+</details>
